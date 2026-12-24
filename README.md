@@ -3,22 +3,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Omarchy-bar%20plugin-7aa2f7" alt="Omarchy bar plugin">
   <img src="https://img.shields.io/badge/Quickshell-QML-9ece6a" alt="Quickshell QML">
-  <img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT">
-  <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="Version 1.0.0">
-  <img src="https://img.shields.io/badge/engine-jfp--sensor%20v0.3.0-orange" alt="Engine: jfp-sensor v0.3.0">
+  <img src="https://img.shields.io/badge/plugin-MIT-blue" alt="Plugin license: MIT">
+  <img src="https://img.shields.io/badge/engine-PolyForm%20NC%201.0.0-orange" alt="Engine license: PolyForm Noncommercial 1.0.0">
   <img src="https://img.shields.io/badge/gestures-13%20local%20ONNX-brightgreen" alt="13 local ONNX gestures">
-  <img src="https://img.shields.io/badge/i18n-EN%20%2B%20PL-purple" alt="i18n: EN + PL">
-  <img src="https://img.shields.io/badge/platform-Linux%20%2F%20Hyprland-lightgrey" alt="Platform: Linux / Hyprland">
-  <img src="https://img.shields.io/badge/local--only-yes-brightgreen" alt="Local only">
-  <img src="https://img.shields.io/badge/no%20cloud-yes-brightgreen" alt="No cloud">
-  <img src="https://img.shields.io/badge/self--hosted-yes-brightgreen" alt="Self-hosted">
   <img src="https://img.shields.io/badge/Ed25519-signed-blueviolet" alt="Ed25519 signed atoms">
-  <img src="https://img.shields.io/badge/no%20pixels-sent-informational" alt="No pixels sent">
-  <img src="https://img.shields.io/badge/no%20LLMs-required-brightgreen" alt="No LLMs required">
-  <img src="https://img.shields.io/badge/no%20Docker-yes-brightgreen" alt="No Docker">
-  <img src="https://img.shields.io/badge/no%20Python%20runtime-yes-brightgreen" alt="No Python runtime">
-  <img src="https://img.shields.io/badge/proof%20chain-built--in%20SHA--256-blueviolet" alt="Built-in proof chain SHA-256">
-  <img src="https://img.shields.io/badge/MCP-stdio-purple" alt="MCP stdio">
+  <img src="https://img.shields.io/badge/pixels%20sent-0-informational" alt="0 pixels sent">
+  <img src="https://img.shields.io/badge/i18n-EN%20%2B%20PL-purple" alt="i18n: EN + PL">
 </p>
 
 <p align="center">
