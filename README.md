@@ -41,7 +41,7 @@ jfp-sensor init-config --profile desk-demo
 ## Install Plugin
 
 ```bash
-omarchy plugin install https://github.com/jarohull-ai/omarchy-jfp-sensor
+omarchy plugin add https://github.com/jarohull-ai/omarchy-jfp-sensor --enable
 omarchy bar put jarohull.jfp-sensor --section right
 ```
 
