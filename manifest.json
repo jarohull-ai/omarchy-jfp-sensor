@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "jarohull.jfp-sensor",
+  "name": "JFP Sensor",
+  "version": "1.0.0",
+  "author": "jarohull-ai",
+  "license": "MIT",
+  "description": "No hands on deck. Local signed camera and 13-gesture hand controller for Omarchy (zero pixels leaked).",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "JFP Sensor",
+    "description": "No hands on deck. Local signed camera and 13-gesture hand controller with status PopupCard and quick controls.",
+    "category": "Tools",
+    "aliases": [
+      "jfp",
+      "sensor",
+      "camera",
+      "gestures",
+      "hands"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
