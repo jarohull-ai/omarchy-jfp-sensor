@@ -54,6 +54,13 @@ omarchy plugin validate ~/.config/omarchy/plugins/jarohull.jfp-sensor
 omarchy bar put jarohull.jfp-sensor --section right
 ```
 
+## Remove
+
+```bash
+omarchy bar remove jarohull.jfp-sensor
+omarchy plugin remove jarohull.jfp-sensor
+```
+
 ## Customizing Actions
 
 Left-click the eye icon → **Edit `config.toml`** (or edit `~/.config/jfp-sensor/config.toml`):
