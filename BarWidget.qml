@@ -326,9 +326,11 @@ BarWidget {
     onTriggered: root.refreshStatus()
   }
 
+  readonly property string queryScriptPath: Qt.resolvedUrl("jfp-sensor-query.sh").toString().replace(/^file:\/\//, "")
+
   Process {
     id: statusProc
-    command: ["jfp-sensor", "status", "--json"]
+    command: ["bash", root.queryScriptPath, "status"]
     stdout: StdioCollector {
       onStreamFinished: root.applyStatusOutput(text)
     }
@@ -336,7 +338,7 @@ BarWidget {
 
   Process {
     id: senseProc
-    command: ["jfp-sensor", "sense", "--seconds", "30", "--format", "json"]
+    command: ["bash", root.queryScriptPath, "sense"]
     stdout: StdioCollector {
       onStreamFinished: root.applySenseOutput(text)
     }
@@ -344,7 +346,7 @@ BarWidget {
 
   Process {
     id: watchProc
-    command: ["jfp-sensor", "watch", "--format", "text"]
+    command: ["bash", root.queryScriptPath, "watch"]
     stdout: SplitParser {
       splitMarker: "\n"
       onRead: function(line) {
