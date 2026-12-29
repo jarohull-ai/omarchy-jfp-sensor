@@ -53,21 +53,21 @@ Requires `ffmpeg` in `PATH` and the pinned `jfp-sensor` engine (`v0.3.0`, commit
 ### Option 1 — Verified prebuilt binary (`v0.3.0`, Linux `x86_64`)
 
 ```bash
-curl -fsSLO https://github.com/jarohull-ai/JFP-Sensor-Interface/releases/download/v0.3.0/jfp-sensor-v0.3.0-x86_64-unknown-linux-gnu.tar.gz
+curl -fsSLO https://github.com/jarohull-ai/JFP-Sensor-Interface/releases/download/v0.3.0/jfp-sensor-v0.3.0-x86_64-unknown-linux-gnu.tar.gz && \
 printf '%s  %s\n' \
   'b1b2d241966b4a15681139e6d8b5ec993705412837656899e679d448e6552a3a' \
-  'jfp-sensor-v0.3.0-x86_64-unknown-linux-gnu.tar.gz' | sha256sum -c -
-tar -xzf jfp-sensor-v0.3.0-x86_64-unknown-linux-gnu.tar.gz
+  'jfp-sensor-v0.3.0-x86_64-unknown-linux-gnu.tar.gz' | sha256sum -c - && \
+tar -xzf jfp-sensor-v0.3.0-x86_64-unknown-linux-gnu.tar.gz && \
 install -Dm755 jfp-sensor-v0.3.0-x86_64-unknown-linux-gnu/jfp-sensor ~/.local/bin/jfp-sensor
 ```
 
 ### Option 2 — Build from pinned source commit (`v0.3.0`)
 
 ```bash
-git clone https://github.com/jarohull-ai/JFP-Sensor-Interface.git
-cd JFP-Sensor-Interface
-git checkout 9cba64455aa6685393f0f254d33825796bbf5a84
-cargo build --release --locked
+git clone https://github.com/jarohull-ai/JFP-Sensor-Interface.git && \
+cd JFP-Sensor-Interface && \
+git checkout 9cba64455aa6685393f0f254d33825796bbf5a84 && \
+cargo build --release --locked && \
 install -Dm755 target/release/jfp-sensor ~/.local/bin/jfp-sensor
 ```
 

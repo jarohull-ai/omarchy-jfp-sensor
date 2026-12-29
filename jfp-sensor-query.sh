@@ -12,7 +12,8 @@ case "${1:-}" in
     ;;
   sense)
     # Hard cap: 256 KiB + 1 sentinel byte (BarWidget rejects > 262144 bytes).
-    timeout 5 jfp-sensor sense --seconds 30 --format json 2>/dev/null | head -c 262145
+    # `--seconds 30` queries the 30s lookback window; 35s outer deadline gives full headroom.
+    timeout 35 jfp-sensor sense --seconds 30 --format json 2>/dev/null | head -c 262145
     ;;
   watch)
     # Hard cap: split any line exceeding 2048 bytes before SplitParser sees it.
